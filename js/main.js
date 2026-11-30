@@ -368,6 +368,17 @@
       msgEl.className = 'form-message';
       msgEl.textContent = '';
 
+      function showSendError(specific) {
+        msgEl.className = 'form-message form-message--error';
+        if (specific) {
+          msgEl.textContent = specific;
+          return;
+        }
+        msgEl.innerHTML = 'Sorry, your enquiry could not be sent. Please try again, or email us at ' +
+          '<a href="mailto:enquiry@solariswireless.com">enquiry@solariswireless.com</a> ' +
+          'or call <a href="tel:+1-305-222-7353">+1 (305) 222-7353</a>.';
+      }
+
       var btn = form.querySelector('button[type="submit"]');
       var originalText = btn ? btn.textContent : '';
       if (btn) { btn.disabled = true; btn.textContent = 'Sending\u2026'; }
@@ -377,21 +388,23 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(fields)
       })
-        .then(function(res) { return res.json(); })
-        .then(function(data) {
-          if (data.success) {
+        .then(function(res) {
+          return res.json().catch(function() { return {}; }).then(function(data) {
+            return { ok: res.ok, status: res.status, data: data };
+          });
+        })
+        .then(function(r) {
+          if (r.ok && r.data.success) {
             form.reset();
             showModal();
           } else {
-            // Still show modal, submission was received even if email failed
-            form.reset();
-            showModal();
+            // Keep what they typed so nothing is lost, and give a direct route.
+            // 400 = a field problem the visitor can fix; anything else = our side.
+            showSendError(r.status === 400 && r.data && r.data.error ? r.data.error : null);
           }
         })
         .catch(function() {
-          // Network error, show modal anyway so user isn't left hanging
-          form.reset();
-          showModal();
+          showSendError(null);
         })
         .finally(function() {
           if (btn) { btn.disabled = false; btn.textContent = originalText; }

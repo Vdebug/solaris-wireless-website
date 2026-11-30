@@ -1,38 +1,48 @@
-const { google } = require('googleapis');
+// Lead form handler. Emails go out through Resend (solariswireless.com is a
+// verified sending domain). The Google Sheet log is a best-effort extra: it
+// only runs when the Google OAuth vars are set, and its failure never blocks
+// the emails.
 
-function getAuth() {
-  const auth = new google.auth.OAuth2(
-    process.env.GMAIL_CLIENT_ID,
-    process.env.GMAIL_CLIENT_SECRET
-  );
-  auth.setCredentials({ refresh_token: process.env.GMAIL_REFRESH_TOKEN });
-  return auth;
-}
+// Where lead alerts go, and where any reply from a lead lands.
+const LEADS_INBOX = process.env.LEADS_INBOX || 'enquiry@solariswireless.com';
+const FROM = process.env.RESEND_FROM || 'Solaris Wireless <enquiry@solariswireless.com>';
 
-async function sendEmail({ to, subject, html }) {
-  const gmail = google.gmail({ version: 'v1', auth: getAuth() });
-  const from = `"Solaris Wireless" <${process.env.GMAIL_USER}>`;
-  const mime = [
-    `From: ${from}`,
-    `To: ${to}`,
-    `Subject: ${subject}`,
-    'MIME-Version: 1.0',
-    'Content-Type: text/html; charset=UTF-8',
-    '',
-    html,
-  ].join('\r\n');
-
-  const raw = Buffer.from(mime)
-    .toString('base64')
-    .replace(/\+/g, '-')
-    .replace(/\//g, '_')
-    .replace(/=+$/, '');
-
-  await gmail.users.messages.send({ userId: 'me', requestBody: { raw } });
+async function sendEmail({ to, subject, html, text, replyTo }) {
+  const key = process.env.RESEND_API_KEY;
+  if (!key) throw new Error('RESEND_API_KEY not set');
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 10000);
+  try {
+    const res = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        from: FROM,
+        to: to.split(',').map((s) => s.trim()).filter(Boolean),
+        subject,
+        html,
+        text,
+        reply_to: replyTo,
+      }),
+      signal: controller.signal,
+    });
+    const body = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(`Resend ${res.status}: ${body.message || 'send failed'}`);
+    return body.id;
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 async function logToSheet(d) {
-  const sheets = google.sheets({ version: 'v4', auth: getAuth() });
+  const { GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN, SHEET_ID } = process.env;
+  if (!GMAIL_CLIENT_ID || !GMAIL_CLIENT_SECRET || !GMAIL_REFRESH_TOKEN || !SHEET_ID) {
+    throw new Error('sheet log skipped: Google vars not set');
+  }
+  const { google } = require('googleapis');
+  const auth = new google.auth.OAuth2(GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET);
+  auth.setCredentials({ refresh_token: GMAIL_REFRESH_TOKEN });
+  const sheets = google.sheets({ version: 'v4', auth });
   // Prefix phone with apostrophe so Sheets treats "+1 305..." as text, not a formula.
   const phoneCell = d.phone ? `'${d.phone}` : '';
   await sheets.spreadsheets.values.append({
@@ -182,7 +192,7 @@ function leadReplyHtml(d) {
 </html>`;
 }
 
-// ── Notification to Vasu ───────────────────────────────────────────────────
+// ── Lead alert to the Solaris inbox ───────────────────────────────────────────────────
 function notifyHtml(d) {
   const sheetUrl = `https://docs.google.com/spreadsheets/d/${process.env.SHEET_ID}`;
   return `<!DOCTYPE html>
@@ -215,6 +225,38 @@ function notifyHtml(d) {
   </table>
 </body>
 </html>`;
+}
+
+// Plain-text versions (better inbox placement than HTML-only mail).
+function notifyText(d) {
+  return [
+    'New lead - Solaris Wireless',
+    '',
+    `Name: ${d.firstName} ${d.lastName}`,
+    `Email: ${d.email}`,
+    `Phone: ${d.phone}`,
+    `Organisation: ${d.organisation}`,
+    `Interest: ${d.interest}`,
+    '',
+    d.message,
+    '',
+    'Reply to this email to answer the lead directly.',
+  ].join('\n');
+}
+
+function leadReplyText(d) {
+  return [
+    `Thank you, ${d.firstName}.`,
+    '',
+    'We have received your enquiry and a member of the Solaris Wireless team will be in touch within one business day.',
+    '',
+    `Area of interest: ${d.interest}`,
+    `Organisation: ${d.organisation}`,
+    '',
+    'You can reply to this email at any time.',
+    '',
+    'The Solaris Wireless Team',
+  ].join('\n');
 }
 
 // ── Vercel serverless handler ─────────────────────────────────────────────
@@ -250,25 +292,29 @@ module.exports = async function handler(req, res) {
       message:      clean(message),
     };
 
-    // Run all three operations in parallel.
-    // Use allSettled so a failure in any one (e.g. Sheets API hiccup or
-    // missing SHEET_ID) does not block the other two. We still log
-    // failures and only return 500 if EVERYTHING failed.
+    // Run all three in parallel. The lead alert to the Solaris inbox is the one
+    // that matters: if it fails, the enquiry is lost, so we return 500 and the
+    // form tells the visitor to email us directly. The sheet log and the
+    // visitor's confirmation are best effort.
     const tasks = await Promise.allSettled([
-      logToSheet(d),
       sendEmail({
-        to: process.env.NOTIFY_EMAIL,
+        to: LEADS_INBOX,
         subject: `New lead: ${d.firstName} ${d.lastName} - ${d.interest}`,
         html: notifyHtml(d),
+        text: notifyText(d),
+        replyTo: d.email,
       }),
       sendEmail({
         to: d.email,
         subject: `Thank you for contacting Solaris Wireless, ${d.firstName}`,
         html: leadReplyHtml(d),
+        text: leadReplyText(d),
+        replyTo: LEADS_INBOX,
       }),
+      logToSheet(d),
     ]);
 
-    const labels = ['sheets-log', 'notify-email', 'lead-reply'];
+    const labels = ['notify-email', 'lead-reply', 'sheets-log'];
     const failures = [];
     tasks.forEach((t, i) => {
       if (t.status === 'rejected') {
@@ -276,10 +322,8 @@ module.exports = async function handler(req, res) {
       }
     });
 
-    if (failures.length === tasks.length) {
-      // Total failure: nothing got through. Return 500 so the form shows the
-      // error UI and the lead can retry.
-      console.error(`[${new Date().toISOString()}] Contact TOTAL FAIL ${d.email}: ${failures.join(' | ')}`);
+    if (tasks[0].status === 'rejected') {
+      console.error(`[${new Date().toISOString()}] Contact LEAD ALERT FAILED ${d.email}: ${failures.join(' | ')}`);
       return res.status(500).json({ success: false, error: 'Unable to process your enquiry. Please try again.' });
     }
 

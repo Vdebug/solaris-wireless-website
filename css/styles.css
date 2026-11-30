@@ -1820,6 +1820,25 @@ div.contact-meta > div.c-meta-row:hover {
   display: block;
 }
 
+/* Message box added by js/main.js under the submit button. */
+.form-message--error {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: var(--radius);
+  font-family: var(--body);
+  font-size: 0.85rem;
+  color: #b91c1c;
+  line-height: 1.5;
+}
+
+.form-message--error a {
+  color: #b91c1c;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
 
 /* --------------------------------------------------------------------------
    12. Footer
