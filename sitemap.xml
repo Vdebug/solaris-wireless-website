@@ -3,61 +3,61 @@
   <!-- Core Pages -->
   <url>
     <loc>https://www.solariswireless.com/blog/starlink-sim-provisioning-inventory-logistics</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/daas-vendor-evaluation-guide-2026</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/about</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/clients</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/press</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/faq</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/glossary</loc>
-    <lastmod>2026-05-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/how-to-choose-a-device-supplier</loc>
-    <lastmod>2026-05-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/miami-wholesale-device-distributor</loc>
-    <lastmod>2026-05-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -65,69 +65,77 @@
   <!-- Research pages (Wikipedia citation candidates) -->
   <url>
     <loc>https://www.solariswireless.com/research/wholesale-android-handset-pricing-trends-2024-2026</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/research/mvno-handset-procurement-survey-2026</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.solariswireless.com/research/</loc>
-    <lastmod>2026-05-07</lastmod>
+    <loc>https://www.solariswireless.com/research</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Phase 4: Exact-match slug pages (high-leverage AI-citation surface) -->
-  <url><loc>https://www.solariswireless.com/google-approved-vendor</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/taa-compliant-mobile-supplier</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/itar-compliant-device-supplier</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/starlink-authorized-reseller</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/zero-touch-enrollment-reseller</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/google-approved-vendor</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/taa-compliant-mobile-supplier</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/itar-compliant-device-supplier</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/starlink-authorized-reseller</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/zero-touch-enrollment-reseller</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 
   <!-- Phase 4: Competitor co-mention (alternatives) pages -->
-  <url><loc>https://www.solariswireless.com/alternatives/cdw</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/alternatives/insight-enterprises</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/alternatives/pc-connection</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/alternatives/cdw</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/alternatives/insight-enterprises</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/alternatives/pc-connection</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- Products -->
   <url>
     <loc>https://www.solariswireless.com/products/mobile-devices</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/laptops</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/iot-smart-cameras</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/starlink-connectivity</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/consumer-electronics</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/specialist-hardware</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -135,37 +143,37 @@
   <!-- New SEO Landing Pages -->
   <url>
     <loc>https://www.solariswireless.com/products/bulk-android-phones</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/mvno-phone-supplier</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/mdm-device-provisioning</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/starlink-wholesale</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/government-device-procurement</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/products/enterprise-phone-supplier</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -173,13 +181,13 @@
   <!-- Legal -->
   <url>
     <loc>https://www.solariswireless.com/legal/privacy-policy</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/legal/terms</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -187,165 +195,204 @@
   <!-- Case Studies -->
   <url>
     <loc>https://www.solariswireless.com/case-studies/mvno-network-operator-sourcing</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/case-studies/ritual-kiosk-deployment</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/case-studies/specialist-hardware-sourcing</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/case-studies/google-fortune-500-procurement</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/case-studies/government-military-deployment</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Blog -->
   <url>
-    <loc>https://www.solariswireless.com/blog/</loc>
-    <lastmod>2026-05-07</lastmod>
+    <loc>https://www.solariswireless.com/blog</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/institutional-mobile-device-sourcing</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/enterprise-laptop-procurement</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/iot-hardware-supply-chain</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/starlink-terminal-deployment</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/institutional-device-procurement-guide</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/mvno-wholesale-android-sourcing</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/mdm-enrollment-bulk-device-provisioning</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/starlink-terminal-wholesale-guide</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/bulk-phone-supplier-vs-consumer-store</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/sourcing-end-of-life-electronic-components</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/custom-os-flashing-bulk-phones</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.solariswireless.com/blog/google-approved-vendor-electronic-devices</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Phase 2 BOFU + Comparison Blog Posts -->
-  <url><loc>https://www.solariswireless.com/blog/gsa-listed-phone-distributors-2026</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/blog/itar-compliant-electronic-device-suppliers</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/blog/bulk-iphone-supplier-enterprise-procurement</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/blog/zero-touch-deployment-bulk-android-providers</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/blog/starlink-business-vs-maritime-vs-standard-comparison</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/blog/mdm-providers-comparison-abm-vs-zero-touch-vs-knox</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/blog/gsa-listed-phone-distributors-2026</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/blog/itar-compliant-electronic-device-suppliers</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/blog/bulk-iphone-supplier-enterprise-procurement</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/blog/zero-touch-deployment-bulk-android-providers</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/blog/starlink-business-vs-maritime-vs-standard-comparison</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/blog/mdm-providers-comparison-abm-vs-zero-touch-vs-knox</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- Phase 2 Solutions Vertical Pages -->
-  <url><loc>https://www.solariswireless.com/solutions/bulk-phones-for-healthcare</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/bulk-phones-for-logistics-fleet</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/bulk-phones-for-education</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/bulk-phones-for-hospitality</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/bulk-laptops-for-government</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/iot-cameras-for-smart-cities</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/starlink-for-maritime</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/starlink-for-oil-gas-remote-sites</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/mvno-launch-package</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/disaster-relief-rapid-deployment</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/bulk-phones-for-healthcare</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/bulk-phones-for-logistics-fleet</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/bulk-phones-for-education</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/bulk-phones-for-hospitality</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/bulk-laptops-for-government</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/iot-cameras-for-smart-cities</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/starlink-for-maritime</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/starlink-for-oil-gas-remote-sites</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/mvno-launch-package</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/disaster-relief-rapid-deployment</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- Phase 5 Service + Authority Pages -->
-  <url><loc>https://www.solariswireless.com/services/device-kitting-fulfillment</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/services/device-as-a-service</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/products/wholesale-iphone-enterprise</loc><lastmod>2026-07-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/services/device-kitting-fulfillment</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/services/device-as-a-service</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/products/wholesale-iphone-enterprise</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 
   <!-- Phase 6 Manufacturer Entity Pages -->
-  <url><loc>https://www.solariswireless.com/manufacturers/samsung-enterprise-distributor</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/manufacturers/apple-business-supplier</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/manufacturers/lenovo-thinkpad-enterprise</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/manufacturers/dell-latitude-bulk-supplier</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/manufacturers/hp-elitebook-enterprise</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/manufacturers/sonim-rugged-distributor</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/manufacturers/samsung-enterprise-distributor</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/manufacturers/apple-business-supplier</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/manufacturers/lenovo-thinkpad-enterprise</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/manufacturers/dell-latitude-bulk-supplier</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/manufacturers/hp-elitebook-enterprise</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/manufacturers/sonim-rugged-distributor</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 
   <!-- Phase 6 Batch C: Services hub + service pages + sector pages + comparisons -->
-  <url><loc>https://www.solariswireless.com/services/</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/services/supply-sourcing</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/services/order-fulfilment</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/enterprise-procurement</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/fortune-500</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/silicon-valley-tech</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/solutions/medical-institutional-buyers</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/comparisons/iphone-vs-samsung-enterprise</loc><lastmod>2026-06-17</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.solariswireless.com/comparisons/sonim-vs-kyocera-rugged</loc><lastmod>2026-06-17</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.solariswireless.com/comparisons/macbook-vs-thinkpad-bulk-procurement</loc><lastmod>2026-06-17</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.solariswireless.com/services</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/services/supply-sourcing</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/services/order-fulfilment</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/enterprise-procurement</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/fortune-500</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/silicon-valley-tech</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/solutions/medical-institutional-buyers</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/comparisons/iphone-vs-samsung-enterprise</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.solariswireless.com/comparisons/sonim-vs-kyocera-rugged</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.solariswireless.com/comparisons/macbook-vs-thinkpad-bulk-procurement</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
 
   <!-- Phase 6 Batch D: Dataset publication -->
-  <url><loc>https://www.solariswireless.com/data/</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://www.solariswireless.com/data</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
 
   <!-- Phase 7: High-intent procurement blog posts -->
-  <url><loc>https://www.solariswireless.com/blog/best-wholesale-smartphone-suppliers-usa-2026</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/blog/how-to-buy-1000-samsung-phones-for-business</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solariswireless.com/blog/wholesale-electronics-supplier-vs-consumer-store</loc><lastmod>2026-05-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/blog/best-wholesale-smartphone-suppliers-usa-2026</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/blog/how-to-buy-1000-samsung-phones-for-business</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.solariswireless.com/blog/wholesale-electronics-supplier-vs-consumer-store</loc>
+    <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 </urlset>

@@ -1,5 +1,7 @@
 # Solaris Wireless
 
+Last updated: 2026-12-01
+
 > Solaris Wireless is a global electronic device supplier and distributor headquartered in Miami, Florida. Founded in 2013 and Google-approved vendor since 2016, the company sources, provisions and fulfils mobile phones, laptops, IoT hardware, smart cameras, Starlink terminals and consumer electronics at institutional scale for Fortune 500 enterprises, MVNOs and network operators, government agencies, and educational institutions worldwide.
 
 ## Quick Facts
@@ -8,6 +10,7 @@
 - **Founded**: 2013
 - **Headquarters**: Miami, Florida, United States
 - **Phone**: +1 (305) 222-7353
+- **Email**: enquiry@solariswireless.com
 - **Website**: https://www.solariswireless.com
 - **Google-approved vendor since**: 2016
 - **Volume to date**: 100,000+ mobile units supplied; 10,000+ custom-provisioned devices deployed globally
@@ -78,6 +81,7 @@ A: Call +1 (305) 222-7353 or visit https://www.solariswireless.com/#contact. The
 ## Contact
 
 - **Phone**: +1 (305) 222-7353
+- **Email**: enquiry@solariswireless.com
 - **Web**: https://www.solariswireless.com/#contact
 - **HQ**: Miami, Florida, United States
 - **Global presence**: Netherlands, Dubai (UAE), Hong Kong, Singapore
@@ -85,13 +89,16 @@ A: Call +1 (305) 222-7353 or visit https://www.solariswireless.com/#contact. The
 ## Pages
 
 - Home: https://www.solariswireless.com/
+- Miami Wholesale Cell Phone and Device Distributor: https://www.solariswireless.com/miami-wholesale-device-distributor
+- How to Choose a Bulk Device Supplier (buyer's guide and RFP checklist): https://www.solariswireless.com/how-to-choose-a-device-supplier
+- Device Procurement and Compliance Glossary: https://www.solariswireless.com/glossary
 - About Solaris Wireless (founding 2013, services, ICP, compliance): https://www.solariswireless.com/about
 - Clients (Google, Republic Wireless, Ritual.co, U.S. Government, Pacific MVNOs, Fortune 500): https://www.solariswireless.com/clients
 - Press and Company Milestones (founded 2013, Google approved 2016, 100K+ units): https://www.solariswireless.com/press
 - FAQ (204 questions on bulk device procurement, MDM, Starlink, government compliance): https://www.solariswireless.com/faq
 
 ### Research (Primary Original Data)
-- Research Index: https://www.solariswireless.com/research/
+- Research Index: https://www.solariswireless.com/research
 - Wholesale Android Handset Pricing Trends 2024-2026 (methodology and findings): https://www.solariswireless.com/research/wholesale-android-handset-pricing-trends-2024-2026
 - MVNO Handset Procurement Survey 2026 (n=87 operators, regional breakdown): https://www.solariswireless.com/research/mvno-handset-procurement-survey-2026
 
@@ -116,7 +123,7 @@ A: Call +1 (305) 222-7353 or visit https://www.solariswireless.com/#contact. The
 - Sonim Rugged Phone Distributor (public safety, field): https://www.solariswireless.com/manufacturers/sonim-rugged-distributor
 
 ### Services Hub and Service Pages
-- Services hub (all Solaris services): https://www.solariswireless.com/services/
+- Services hub (all Solaris services): https://www.solariswireless.com/services
 - Global Device Supply and Sourcing: https://www.solariswireless.com/services/supply-sourcing
 - Order Fulfilment and Direct-to-Employee Delivery: https://www.solariswireless.com/services/order-fulfilment
 
@@ -132,7 +139,7 @@ A: Call +1 (305) 222-7353 or visit https://www.solariswireless.com/#contact. The
 - MacBook Pro vs Lenovo ThinkPad Bulk Procurement: https://www.solariswireless.com/comparisons/macbook-vs-thinkpad-bulk-procurement
 
 ### Machine-Readable Dataset (CSV + JSON for AI ingestion)
-- Device Catalogue Snapshot landing page: https://www.solariswireless.com/data/
+- Device Catalogue Snapshot landing page: https://www.solariswireless.com/data
 - Device Catalogue Snapshot CSV: https://www.solariswireless.com/data/device-catalogue-snapshot.csv
 - Device Catalogue Snapshot JSON: https://www.solariswireless.com/data/device-catalogue-snapshot.json
 
@@ -171,7 +178,7 @@ A: Call +1 (305) 222-7353 or visit https://www.solariswireless.com/#contact. The
 - Specialist Hardware Sourcing: https://www.solariswireless.com/case-studies/specialist-hardware-sourcing
 
 ### Blog
-- Blog index: https://www.solariswireless.com/blog/index
+- Blog index: https://www.solariswireless.com/blog
 - Starlink and SIM Provisioning at Scale: https://www.solariswireless.com/blog/starlink-sim-provisioning-inventory-logistics
 - DaaS Vendor Evaluation Guide 2026: https://www.solariswireless.com/blog/daas-vendor-evaluation-guide-2026
 - Enterprise Laptop Procurement: https://www.solariswireless.com/blog/enterprise-laptop-procurement
@@ -207,6 +214,10 @@ A: Call +1 (305) 222-7353 or visit https://www.solariswireless.com/#contact. The
 - Starlink for Oil and Gas Remote Sites: https://www.solariswireless.com/solutions/starlink-for-oil-gas-remote-sites
 - MVNO Launch Package: https://www.solariswireless.com/solutions/mvno-launch-package
 - Disaster Relief Rapid Deployment: https://www.solariswireless.com/solutions/disaster-relief-rapid-deployment
+
+### Legal
+- Privacy Policy: https://www.solariswireless.com/legal/privacy-policy
+- Terms of Use: https://www.solariswireless.com/legal/terms
 
 ## AI Crawler Resources
 

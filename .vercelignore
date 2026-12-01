@@ -23,6 +23,7 @@ youtubevideo4.txt
 
 # Environment + local backend. Never publish.
 .env
+backend/
 backend/.env
 backend/node_modules/
 backend/get-token.js
@@ -42,3 +43,7 @@ icon-picker.html
 # HTTP; if it 404s, every IndexNow ping is rejected. It is a public verification
 # token by design (like a search-engine site-verification file), so it is safe to
 # serve. Do not re-add it here.
+
+# NOTE: root package.json and package-lock.json are NOT ignored on purpose:
+# Vercel needs them to install googleapis for api/contact.js and to pin Node 24.
+# Only backend/package*.json (local dev server) is excluded, via backend/ above.
