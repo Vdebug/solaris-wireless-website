@@ -45,5 +45,5 @@ icon-picker.html
 # serve. Do not re-add it here.
 
 # NOTE: root package.json and package-lock.json are NOT ignored on purpose:
-# Vercel needs them to install googleapis for api/contact.js and to pin Node 24.
+# Vercel needs them to install @googleapis/sheets for api/contact.js and to pin Node 24.
 # Only backend/package*.json (local dev server) is excluded, via backend/ above.
