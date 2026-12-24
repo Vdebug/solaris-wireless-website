@@ -39,7 +39,7 @@ async function logToSheet(d) {
   if (!GMAIL_CLIENT_ID || !GMAIL_CLIENT_SECRET || !GMAIL_REFRESH_TOKEN || !SHEET_ID) {
     throw new Error('sheet log skipped: Google vars not set');
   }
-  const { google } = require('googleapis');
+  const google = require('@googleapis/sheets');
   const auth = new google.auth.OAuth2(GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET);
   auth.setCredentials({ refresh_token: GMAIL_REFRESH_TOKEN });
   const sheets = google.sheets({ version: 'v4', auth });
